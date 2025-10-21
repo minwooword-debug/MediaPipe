@@ -1,3 +1,23 @@
-*.mp4
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
+# Virtual environment
+.venv/
+env/
 venv/
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# Media files
+*.mp4
+*.avi
+*.mov.venv/
+__pycache__/
+*.mp4
+*.avi
+*.mov
