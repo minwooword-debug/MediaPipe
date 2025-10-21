@@ -8,10 +8,6 @@ __pycache__/
 env/
 venv/
 
-# IDE / Editor files
-.vscode/
-.idea/
-
 # Media files
 *.mp4
 *.avi
